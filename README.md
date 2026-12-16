@@ -43,8 +43,8 @@ EMMTEC has confirmed separate corporate settlement accounts in NGN, USD and GBP.
 
 See `docs/booking-platform-architecture.md` and `docs/production-readiness.md` for the integration plan and outstanding launch gates.
 
-## Review branch and launch control
-The `pre-publish-review` branch is a review copy, separate from `main`. No merge, hosting activation or custom-domain change should be made until the owner approves publication.
+## Publication status
+The website source and GitHub Pages deployment workflow have been merged into `main`. The static-site validation job has passed. GitHub Pages hosting still needs to be enabled by selecting **Settings → Pages → Build and deployment → Source → GitHub Actions**. The first deployment will use the default `bolarinwaab.github.io` project URL. The custom domain `travel.emmtecsystemsinternational.com.ng` is not configured yet; verify DNS ownership and add the required DNS records before connecting it. This is a static information and enquiry site, not a live booking or payment engine.
 
 ## Before launch
 - Review every page and the visual identity, including replacing the vector logo artwork with the original supplied logo file if exact brand fidelity is required.
