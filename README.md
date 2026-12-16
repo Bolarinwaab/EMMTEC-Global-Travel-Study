@@ -21,7 +21,7 @@ A responsive multi-page website for EMMTEC Global Travel & Study, affiliated wit
 ## Enquiry workflow
 The travel, study and general contact forms validate required fields in the browser and prepare a structured email to `info@emmtecsystemsinternational.com.ng`. The visitor reviews and sends the email from their own email application. The static website does not store submissions or transmit them to a server. A configured email application is required. A manual email link is shown if the mail application does not open.
 
-These forms are enquiry intake only. They do not issue tickets, reserve accommodation, submit visa or university applications, collect payments, verify job offers, or guarantee visas, admission, scholarships, employment or entry. Actual booking/payment, secure document upload, application tracking, staff CRM and live fare/hotel inventory require authorised provider integrations and a secure backend before launch.
+These forms are enquiry intake only. The travel enquiry captures the visitor's preferred quotation currency (NGN, USD or GBP); this is not a payment selector and does not confirm payment availability. The forms do not issue tickets, reserve accommodation, submit visa or university applications, collect payments, verify job offers, or guarantee visas, admission, scholarships, employment or entry. Actual booking/payment, secure document upload, application tracking, staff CRM and live fare/hotel inventory require authorised provider integrations and a secure backend before launch.
 
 ## Local preview
 From the repository folder, run:
@@ -37,6 +37,11 @@ Then open `http://localhost:8000`.
 - Nigeria: Bethel Street, Ikotun, Lagos — +234 903 273 3733
 - Saudi Arabia: 3138 Badiah District, Riyadh — +966 534 287 419
 - USA: California, USA — +1 510 239 9002
+
+## Currency and payment readiness
+EMMTEC has confirmed separate corporate settlement accounts in NGN, USD and GBP. Account numbers are intentionally not stored in this repository or website source. Paystack's current public currency documentation lists NGN and USD for Nigerian merchants, not GBP; USD settlement also requires provider verification of the Zenith USD domiciliary account. GBP is therefore a quotation preference only until a payment provider confirms GBP checkout and direct GBP settlement to EMMTEC in writing. No payment provider is connected and no live payments are enabled.
+
+See `docs/booking-platform-architecture.md` and `docs/production-readiness.md` for the integration plan and outstanding launch gates.
 
 ## Review branch and launch control
 The `pre-publish-review` branch is a review copy, separate from `main`. No merge, hosting activation or custom-domain change should be made until the owner approves publication.
