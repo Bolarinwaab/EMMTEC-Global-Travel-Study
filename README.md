@@ -12,6 +12,12 @@ A responsive multi-page website for EMMTEC Global Travel & Study, affiliated wit
 - `privacy.html` — current static-site privacy notice
 - `404.html` — not-found page
 
+## Curated clickable opportunity and travel links
+- Travel page: Google Flights, Skyscanner, Booking.com and Google Hotels search pages; official visa and work-authorisation information for the UK, US, Canada, Australia, Saudi Arabia and the EU.
+- Study page: current 2027 featured calls (KAUST Fall 2027, France Excellence Eiffel 2027, Türkiye Scholarships, Erasmus Mundus and DAAD EPOS) plus official national study portals and scholarship discovery links.
+- The featured calls were checked on 16 December 2026. Deadlines and eligibility can change. The website directs visitors to official funders and government portals for final confirmation. Third-party discovery directories are labelled as discovery tools, not the authority for award decisions.
+- Homepage shortcuts link directly to the featured scholarship section and travel search tools.
+
 ## Enquiry workflow
 The travel, study and general contact forms validate required fields in the browser and prepare a structured email to `info@emmtecsystemsinternational.com.ng`. The visitor reviews and sends the email from their own email application. The static website does not store submissions or transmit them to a server. A configured email application is required. A manual email link is shown if the mail application does not open.
 
