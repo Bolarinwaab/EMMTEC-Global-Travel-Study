@@ -87,10 +87,13 @@ No card number, CVV, PIN or OTP is stored by EMMTEC. Never expose secret API key
 
 ## 5. Multi-currency approach
 
-Initial customer-facing currency options: NGN and USD, subject to gateway approval.
-- NGN is the default settlement currency for the existing corporate naira account.
-- USD settlement requires a verified USD domiciliary account and Paystack approval.
-- Show other currency conversions as estimates only until the payment gateway supports those currencies for EMMTEC.
+EMMTEC has confirmed corporate settlement accounts in NGN, USD and GBP. The account numbers are deliberately excluded from this repository and must be entered only in a verified payment provider dashboard.
+
+- NGN: intended default checkout and settlement currency, subject to merchant approval.
+- USD: EMMTEC has a USD domiciliary account. Paystack's current Nigeria documentation supports NGN and USD payments and requires a Zenith USD domiciliary account for USD payouts; merchant and account verification remain mandatory.
+- GBP: EMMTEC has a GBP domiciliary account, but Paystack's current Nigerian currency table does not list GBP. GBP must remain a quote/display currency until a provider confirms GBP acceptance and direct GBP settlement to EMMTEC's nominated corporate account in writing.
+- SAR and other currencies: display indicative conversions only unless a provider approves both checkout and settlement routes.
+- Keep checkout currency, cardholder billing currency and bank settlement currency distinct in all customer disclosures.
 - Store every transaction in ISO currency code and decimal-safe minor units; never use floating-point arithmetic for money.
 - Show exchange-rate source and timestamp, and lock the quote for a short disclosed period.
 - Do not silently convert a customer's payment currency.
@@ -147,8 +150,10 @@ Staff:
 
 ### Phase 0 — business onboarding and decisions
 - Register Paystack merchant account and complete company verification.
-- Confirm whether Zenith corporate account is NGN-only or whether a USD domiciliary account also exists.
-- Apply for international card acceptance.
+- EMMTEC has confirmed separate NGN, USD and GBP corporate settlement accounts; verify ownership and account details directly inside the merchant dashboard.
+- Register Paystack and request international card acceptance; configure NGN first and request USD only after provider verification.
+- Ask Paystack in writing whether GBP checkout and GBP settlement are available for this Nigerian merchant (current public supported-currency documentation lists NGN and USD for Nigeria, not GBP). If not, evaluate Flutterwave or another regulated provider for GBP acceptance and direct GBP payout to the EMMTEC GBP corporate account.
+- Do not enable GBP payments based solely on the existence of a GBP bank account; obtain provider confirmation of the exact currency and settlement rail.
 - Apply to Duffel and hotel supplier(s); obtain commercial terms, approval and sandbox credentials.
 - Confirm EMMTEC's travel agency accreditation/partner arrangements and operational support coverage.
 
@@ -164,8 +169,9 @@ Staff:
 
 ### Phase 3 — payment sandbox
 - Integrate Paystack test mode and webhook verification.
-- Test NGN, international card scenarios and USD only if enabled by provider.
-- Test settlement ledger and reconciliation.
+- Test NGN and international-card scenarios; test USD only after the provider enables it for EMMTEC.
+- Keep GBP checkout disabled until a provider approves GBP acceptance and direct GBP settlement to EMMTEC's GBP corporate account.
+- Test settlement ledger and reconciliation for each separately approved currency.
 
 ### Phase 4 — hotels and support
 - Integrate approved hotel inventory and booking workflow.
@@ -192,3 +198,8 @@ Do not launch live booking until:
 ## 11. Secrets and credentials
 
 Never send bank login credentials, gateway secret keys, API tokens, passport scans or card details in chat or commit them to GitHub. Add secrets through the hosting provider's encrypted environment-variable settings. The public website must not display the full corporate bank account number.
+
+
+## 12. Confirmed EMMTEC currency-account position (16 December 2026)
+
+EMMTEC has confirmed that it maintains separate corporate accounts for NGN, USD and GBP. No account numbers are stored in this repository, application source, public documentation or chat-generated configuration. Finance must enter and verify the relevant account details only in the selected provider's secure merchant dashboard. The existence of a bank account does not itself establish that a payment processor supports settlement to it.
