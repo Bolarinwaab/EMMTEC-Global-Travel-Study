@@ -42,10 +42,10 @@ Official references:
 7. Save provider approval evidence and exact fee, refund, chargeback, payout and currency-conversion terms for finance review.
 
 ### GBP alternative
-If Paystack cannot approve GBP, request a written proposal from Flutterwave and at least one other regulated provider. Confirm:
+If Paystack cannot approve GBP, request a written proposal from Flutterwave and at least one other regulated provider. Flutterwave's public payment-method table lists GBP for the United Kingdom, and its payout documentation lists GBP transfers to UK bank accounts; this does not establish that a Nigeria-registered merchant can collect GBP and settle directly to a GBP domiciliary account held at Zenith Nigeria. Obtain written confirmation for EMMTEC's exact legal entity and beneficiary account before choosing it. Confirm:
 - Nigerian company eligibility and merchant-of-record arrangement.
 - GBP card acceptance and GBP-denominated checkout.
-- Direct GBP payout to the nominated EMMTEC GBP corporate account (not automatic conversion to NGN or USD).
+- Direct GBP payout specifically to the nominated EMMTEC GBP corporate domiciliary account at Zenith Nigeria (not a UK beneficiary account and not automatic conversion to NGN or USD).
 - Minimum payout, fees, FX spread, reserves, settlement cycle, chargebacks and refunds.
 - Whether flight/travel merchant category and supplier payments are permitted.
 
